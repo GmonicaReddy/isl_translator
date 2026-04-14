@@ -1,0 +1,132 @@
+{
+  "gestures": {
+    "hello": {
+      "id": "hello",
+      "word": "Hello",
+      "category": "greeting",
+      "landmarks_pattern": "hand_wave",
+      "animation_sequence": ["wave_right", "neutral"]
+    },
+    "thank_you": {
+      "id": "thank_you",
+      "word": "Thank you",
+      "category": "courtesy",
+      "landmarks_pattern": "hand_to_chin",
+      "animation_sequence": ["hand_to_chin", "forward"]
+    },
+    "help": {
+      "id": "help",
+      "word": "Help",
+      "category": "request",
+      "landmarks_pattern": "fist_up",
+      "animation_sequence": ["fist_up", "shake"]
+    },
+    "yes": {
+      "id": "yes",
+      "word": "Yes",
+      "category": "response",
+      "landmarks_pattern": "nod_fist",
+      "animation_sequence": ["fist", "nod_down", "nod_up"]
+    },
+    "no": {
+      "id": "no",
+      "word": "No",
+      "category": "response",
+      "landmarks_pattern": "shake_hand",
+      "animation_sequence": ["hand_up", "shake_left", "shake_right"]
+    },
+    "please": {
+      "id": "please",
+      "word": "Please",
+      "category": "courtesy",
+      "landmarks_pattern": "circle_chest",
+      "animation_sequence": ["hand_to_chest", "circle"]
+    },
+    "sorry": {
+      "id": "sorry",
+      "word": "Sorry",
+      "category": "courtesy",
+      "landmarks_pattern": "fist_circle_chest",
+      "animation_sequence": ["fist_to_chest", "circle_motion"]
+    },
+    "good": {
+      "id": "good",
+      "word": "Good",
+      "category": "emotion",
+      "landmarks_pattern": "thumbs_up",
+      "animation_sequence": ["thumbs_up"]
+    },
+    "bad": {
+      "id": "bad",
+      "word": "Bad",
+      "category": "emotion",
+      "landmarks_pattern": "thumbs_down",
+      "animation_sequence": ["thumbs_down"]
+    },
+    "water": {
+      "id": "water",
+      "word": "Water",
+      "category": "need",
+      "landmarks_pattern": "w_to_mouth",
+      "animation_sequence": ["w_sign", "to_mouth"]
+    },
+    "food": {
+      "id": "food",
+      "word": "Food",
+      "category": "need",
+      "landmarks_pattern": "hand_to_mouth",
+      "animation_sequence": ["fingers_together", "to_mouth", "repeat"]
+    },
+    "home": {
+      "id": "home",
+      "word": "Home",
+      "category": "place",
+      "landmarks_pattern": "roof_shape",
+      "animation_sequence": ["hands_together", "roof_shape"]
+    },
+    "family": {
+      "id": "family",
+      "word": "Family",
+      "category": "relation",
+      "landmarks_pattern": "f_circle",
+      "animation_sequence": ["f_sign", "circle_motion"]
+    },
+    "friend": {
+      "id": "friend",
+      "word": "Friend",
+      "category": "relation",
+      "landmarks_pattern": "hook_fingers",
+      "animation_sequence": ["hook_index", "twist"]
+    },
+    "happy": {
+      "id": "happy",
+      "word": "Happy",
+      "category": "emotion",
+      "landmarks_pattern": "smile_gesture",
+      "animation_sequence": ["hands_up", "chest_circle"]
+    },
+    "sad": {
+      "id": "sad",
+      "word": "Sad",
+      "category": "emotion",
+      "landmarks_pattern": "face_down",
+      "animation_sequence": ["hands_to_face", "down_motion"]
+    },
+    "you": {
+      "id": "you",
+      "word": "You",
+      "category": "pronoun",
+      "animation_sequence": ["point_forward"]
+    }
+  },
+  "categories": [
+    "greeting",
+    "courtesy",
+    "request",
+    "response",
+    "emotion",
+    "need",
+    "place",
+    "relation"
+  ]
+}

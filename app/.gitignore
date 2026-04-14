@@ -1,0 +1,23 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+
+# Node
+node_modules/
+
+# OS
+.DS_Store
+
+# Environment
+.env
+
+# Logs
+*.log
+
+# Python cache
+*.pyo
+*.pyd
+
+# Mac
+.DS_Store
